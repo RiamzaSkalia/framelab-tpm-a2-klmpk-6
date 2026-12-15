@@ -1,0 +1,18 @@
+LANGKAH MENYALAKAN DAN MENGHENTIKAN STREAMLIT
+
+MENYALAKAN STREAMLIT
+1. Buka terminal VS Code pada folder proyek FrameLab_Streamlit.
+2. Jalankan perintah berikut:
+
+   .\\.venv\\Scripts\\python.exe -m streamlit run app.py
+
+3. Buka alamat berikut di browser jika halaman belum terbuka otomatis:
+
+   http://localhost:8501
+
+4. Biarkan terminal tetap terbuka selama aplikasi digunakan.
+
+MENGHENTIKAN STREAMLIT
+1. Kembali ke terminal yang sedang menjalankan Streamlit.
+2. Tekan Ctrl + C.
+3. Tunggu sampai proses berhenti dan prompt terminal muncul kembali.
